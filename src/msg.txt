@@ -1,0 +1,2 @@
+I/O Streams in Java provide flexible tools for data processing.
+This laboratory work demonstrates encryption and decryption.
